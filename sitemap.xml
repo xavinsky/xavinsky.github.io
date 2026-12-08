@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tekio.org/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://tekio.org/memoria/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://tekio.org/memoria-gcp/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://tekio.org/amelioria/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://tekio.org/exemplia/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://tekio.org/search-video-google-cloud-tech/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://tekio.org/berlue-pitch/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://tekio.org/edustar/</loc><lastmod>2026-11-12</lastmod></url>
-</urlset>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://tekio.org/sitemap-pages.xml</loc></sitemap>
+  <sitemap><loc>https://tekio.org/memoria/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://tekio.org/memoria-gcp/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://tekio.org/amelioria/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://tekio.org/exemplia/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://tekio.org/search-video-google-cloud-tech/sitemap.xml</loc></sitemap>
+</sitemapindex>
